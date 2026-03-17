@@ -1,0 +1,38 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "vibedrop/snippet",
+    "version": "1.0.0",
+    "title": "VibeDrop",
+    "category": "embed",
+    "icon": "editor-code",
+    "description": "Drop your vibe-coded HTML/CSS/JS directly into the page.",
+    "keywords": [ "vibedrop", "html", "code", "embed", "vibe", "ai" ],
+    "supports": {
+        "html": false,
+        "align": [ "wide", "full" ],
+        "spacing": {
+            "margin": true,
+            "padding": true
+        }
+    },
+    "attributes": {
+        "html": {
+            "type": "string",
+            "default": ""
+        },
+        "styleMode": {
+            "type": "string",
+            "default": "blend",
+            "enum": [ "standalone", "blend" ]
+        },
+        "label": {
+            "type": "string",
+            "default": ""
+        }
+    },
+    "textdomain": "vibedrop",
+    "editorScript": "file:./editor.js",
+    "editorStyle": "file:./editor.css",
+    "render": "file:./render.php"
+}

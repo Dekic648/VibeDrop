@@ -1,0 +1,126 @@
+/**
+ * VibeDrop Admin Styles
+ */
+
+/* Editor wrapper */
+.vibedrop-editor-wrap {
+    margin: -6px -12px -12px;
+}
+
+.vibedrop-editor-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 12px;
+    background: #f0f0f1;
+    border-bottom: 1px solid #c3c4c7;
+}
+
+.vibedrop-editor-hint {
+    color: #646970;
+    font-size: 12px;
+    font-style: italic;
+}
+
+#vibedrop-html-editor {
+    width: 100%;
+    min-height: 400px;
+    font-family: Consolas, Monaco, "Andale Mono", "Ubuntu Mono", monospace;
+    font-size: 13px;
+    line-height: 1.6;
+    tab-size: 2;
+    border: none;
+    border-top: 1px solid #c3c4c7;
+    resize: vertical;
+    padding: 12px;
+}
+
+/* CodeMirror overrides */
+.vibedrop-editor-wrap .CodeMirror {
+    min-height: 400px;
+    border: none;
+    border-top: 1px solid #c3c4c7;
+}
+
+/* Preview */
+.vibedrop-preview-wrap {
+    margin: -6px -12px -12px;
+}
+
+.vibedrop-preview-toolbar {
+    display: flex;
+    align-items: center;
+    padding: 8px 12px;
+    background: #f0f0f1;
+    border-bottom: 1px solid #c3c4c7;
+}
+
+.vibedrop-preview-container {
+    min-height: 200px;
+    padding: 16px;
+    background: #fff;
+    position: relative;
+}
+
+.vibedrop-preview-placeholder {
+    color: #a7aaad;
+    text-align: center;
+    padding: 40px 0;
+    font-style: italic;
+}
+
+.vibedrop-preview-loading {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+}
+
+.vibedrop-preview-loading::after {
+    content: "Rendering...";
+    color: #646970;
+    font-style: italic;
+}
+
+/* Shortcode display */
+.vibedrop-shortcode-display input {
+    background: #f6f7f7;
+    border-color: #2271b1;
+    cursor: pointer;
+}
+
+.vibedrop-shortcode-display input:focus {
+    background: #fff;
+}
+
+/* Info box */
+#vibedrop_info ul {
+    list-style: disc;
+    padding-left: 20px;
+}
+
+#vibedrop_info li {
+    margin-bottom: 4px;
+    color: #50575e;
+}
+
+/* Upload button */
+.vibedrop-upload-btn .dashicons {
+    font-size: 16px;
+    width: 16px;
+    height: 16px;
+    margin-right: 4px;
+}
+
+/* Responsive preview */
+@media (min-width: 1200px) {
+    #vibedrop_preview {
+        margin-top: 0;
+    }
+}

@@ -1,0 +1,155 @@
+/**
+ * VibeDrop Block — Editor Styles
+ */
+
+/* Empty state */
+.vibedrop-empty-state .components-placeholder {
+    min-height: 180px;
+}
+
+.vibedrop-empty-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.vibedrop-empty-or {
+    color: #949494;
+    font-size: 13px;
+}
+
+/* Filled state */
+.vibedrop-filled-state {
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    overflow: hidden;
+    background: #fff;
+}
+
+.vibedrop-block-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    background: #f6f7f7;
+    border-bottom: 1px solid #e0e0e0;
+    min-height: 40px;
+}
+
+.vibedrop-block-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #1e1e1e;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    white-space: nowrap;
+}
+
+.vibedrop-block-label .dashicons {
+    font-size: 16px;
+    width: 16px;
+    height: 16px;
+    color: #3858e9;
+}
+
+.vibedrop-block-info {
+    font-size: 11px;
+    color: #757575;
+    flex: 1;
+    text-align: right;
+    margin-right: 8px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.vibedrop-block-actions {
+    display: flex;
+    gap: 2px;
+}
+
+.vibedrop-block-actions .components-button {
+    min-width: 0;
+    padding: 4px;
+}
+
+/* Preview iframe */
+.vibedrop-block-preview {
+    width: 100%;
+    min-height: 100px;
+    border: none;
+    display: block;
+    background: #fff;
+}
+
+/* Code editor overlay */
+.vibedrop-code-editor-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 100001;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+.vibedrop-code-editor-modal {
+    background: #fff;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 900px;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.vibedrop-code-editor-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px;
+    border-bottom: 1px solid #e0e0e0;
+    font-weight: 600;
+}
+
+.vibedrop-code-editor-textarea {
+    flex: 1;
+    width: 100%;
+    border: none;
+    padding: 16px;
+    font-family: Consolas, Monaco, "Andale Mono", "Ubuntu Mono", monospace;
+    font-size: 13px;
+    line-height: 1.6;
+    tab-size: 2;
+    resize: none;
+    outline: none;
+    background: #1e1e1e;
+    color: #d4d4d4;
+    border-radius: 0 0 8px 8px;
+}
+
+/* Block alignment overrides */
+.wp-block-vibedrop-snippet {
+    max-width: 100%;
+}
+
+.wp-block-vibedrop-snippet.alignwide {
+    max-width: var(--wp--style--global--wide-size, 1200px);
+}
+
+.wp-block-vibedrop-snippet.alignfull {
+    max-width: none;
+}
+
+/* Paste target highlight */
+[data-vibedrop-paste-target="true"]:focus-within .components-placeholder {
+    border-color: #3858e9;
+    box-shadow: 0 0 0 1px #3858e9;
+}

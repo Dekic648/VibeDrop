@@ -1,0 +1,19 @@
+/**
+ * VibeDrop Frontend Styles
+ *
+ * Minimal styles for the snippet container.
+ * Most styling comes from the user's vibe-coded CSS (scoped).
+ */
+
+.vibedrop-container {
+    position: relative;
+    width: 100%;
+    /* Reset common theme overrides that could affect layout */
+    box-sizing: border-box;
+}
+
+.vibedrop-container *,
+.vibedrop-container *::before,
+.vibedrop-container *::after {
+    box-sizing: border-box;
+}
